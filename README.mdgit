@@ -1,0 +1,1 @@
+"# Ai-healthcarecoordinator"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/varshaa305/Ai-healthcarecoordinator.gitgit push -u origin main

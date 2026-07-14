@@ -1,0 +1,143 @@
+/* AI Healthcare Coordinator - CSS Theme */
+:root {
+    --primary: #0f766e;        /* Deep Teal */
+    --primary-light: #14b8a6;  /* Mint Teal */
+    --secondary: #2563eb;      /* Clinical Blue */
+    --background: #f8fafc;     /* Slate Light background */
+    --card: #ffffff;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --border: #e2e8f0;
+    --shadow: 0 10px 15px -3px rgba(15, 23, 42, 0.04), 0 4px 6px -4px rgba(15, 23, 42, 0.04);
+}
+
+body {
+    background: var(--background);
+    color: var(--text-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.stApp {
+    background: linear-gradient(135deg, #f0fdfa 0%, #eff6ff 100%);
+}
+
+/* Hero Cards and Headers */
+.hero-card {
+    padding: 1.5rem 2rem;
+    background: linear-gradient(135deg, #0f766e 0%, #1e40af 100%);
+    color: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px -5px rgba(15, 118, 110, 0.3);
+    margin-bottom: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hero-card h2, .hero-card h3 {
+    color: white !important;
+    font-weight: 700;
+    margin: 0 0 0.5rem 0;
+}
+
+.hero-card p {
+    color: #ccfbf1 !important;
+    font-size: 1rem;
+    margin: 0;
+    opacity: 0.9;
+}
+
+/* Metric / Dashboard Cards */
+.metric-card {
+    background: var(--card);
+    padding: 1.25rem;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.08);
+}
+
+.metric-icon {
+    font-size: 2.2rem;
+    background: #f0fdfa;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    color: var(--primary);
+    border: 1px solid #ccfbf1;
+}
+
+.metric-card h4 {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.metric-card p {
+    margin: 0.2rem 0 0 0;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+/* Custom Buttons & Widgets */
+.stButton > button {
+    border-radius: 8px !important;
+    background: linear-gradient(90deg, #0f766e 0%, #2563eb 100%) !important;
+    color: white !important;
+    font-weight: 600 !important;
+    border: none !important;
+    padding: 0.5rem 1.5rem !important;
+    box-shadow: 0 4px 6px -1px rgba(15, 118, 110, 0.2) !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.stButton > button:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 10px 15px -3px rgba(15, 118, 110, 0.3) !important;
+    opacity: 0.95;
+}
+
+/* Inputs and Forms Styling */
+.stTextInput > div > div > input, 
+.stSelectbox > div > div > select, 
+.stTextArea > div > textarea,
+.stNumberInput > div > div > input {
+    border-radius: 8px !important;
+    border: 1px solid var(--border) !important;
+    padding: 0.4rem 0.8rem !important;
+    background-color: white !important;
+}
+
+.stTextInput > div > div > input:focus, 
+.stSelectbox > div > div > select:focus, 
+.stTextArea > div > textarea:focus {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 2px rgba(15, 118, 110, 0.1) !important;
+}
+
+/* Styled Alerts */
+.stAlert {
+    border-radius: 12px !important;
+    border-left: 5px solid !important;
+}
+
+/* Divider styling */
+hr {
+    margin: 1.5rem 0 !important;
+    border: 0;
+    border-top: 1px solid var(--border) !important;
+}
